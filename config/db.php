@@ -25,15 +25,25 @@ $conn->set_charset('utf8mb4');
  * cannot be generated inside plain SQL.
  * Default login: admin@caterflow.com / Admin@123
  */
-$check = $conn->query("SELECT id FROM admins LIMIT 1");
-if ($check && $check->num_rows === 0) {
-    $defaultHash = password_hash('Admin@123', PASSWORD_DEFAULT);
-    $stmt = $conn->prepare("INSERT INTO admins (full_name, email, password) VALUES (?, ?, ?)");
-    $name = 'System Admin';
-    $email = 'admin@caterflow.com';
-    $stmt->bind_param('sss', $name, $email, $defaultHash);
-    $stmt->execute();
-    $stmt->close();
+/**
+ * Secure admin setup
+ */
+$adminEmail = getenv('SW_ADMIN_EMAIL');
+$adminPassword = getenv('SW_ADMIN_PASSWORD');
+
+if ($adminEmail && $adminPassword) {
+    $check = $conn->query("SELECT id FROM admins LIMIT 1");
+
+    if ($check && $check->num_rows === 0) {
+        $hash = password_hash($adminPassword, PASSWORD_DEFAULT);
+        $stmt = $conn->prepare(
+            "INSERT INTO admins (full_name, email, password) VALUES (?, ?, ?)"
+        );
+        $name = 'System Admin';
+        $stmt->bind_param('sss', $name, $adminEmail, $hash);
+        $stmt->execute();
+        $stmt->close();
+    }
 }
 
 if (session_status() === PHP_SESSION_NONE) {
