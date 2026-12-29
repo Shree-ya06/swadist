@@ -1,12 +1,20 @@
-# Secrets & local runtime credentials (never commit to GitHub)
-config/*_settings.json
-config/*.local.php
-.env
 
-# OS & editor files
+# Private credentials
+/config/mail_settings.json
+/config/payment_settings.json
+.env
+.env.*
+
+# Logs and temporary files
+/logs/
+*.log
+*.tmp
+*.temp
+*.bak
+
+# OS and editor files
 .DS_Store
 Thumbs.db
 desktop.ini
-*.log
 .vscode/
 .idea/
