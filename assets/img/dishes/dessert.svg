@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <rect width="600" height="420" fill="#2C1A12"/>
+  <circle cx="300" cy="200" r="130" fill="#3D261A" stroke="#D4A017" stroke-width="2" stroke-opacity=".5"/>
+  <circle cx="300" cy="205" r="82" fill="#D97706"/>
+  <circle cx="275" cy="190" r="16" fill="#FDE68A"/>
+  <circle cx="322" cy="195" r="18" fill="#FCD34D"/>
+  <circle cx="298" cy="224" r="17" fill="#FDE68A"/>
+  <path d="M265 170c12-12 24-12 35 0M305 172c12-12 24-12 35 0" stroke="#FEF3C7" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <text x="300" y="365" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#F4C430">Traditional Desserts</text>
+</svg>

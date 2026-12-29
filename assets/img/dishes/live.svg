@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <rect width="600" height="420" fill="#18221D"/>
+  <circle cx="300" cy="200" r="130" fill="#23332B" stroke="#D4A017" stroke-width="2" stroke-opacity=".5"/>
+  <path d="M210 225h180c0 34-40 55-90 55s-90-21-90-55Z" fill="#D4A017"/>
+  <rect x="200" y="212" width="200" height="14" rx="7" fill="#F4C430"/>
+  <path d="M250 185c-8-14 8-22 0-36M300 180c-8-14 8-22 0-36M350 185c-8-14 8-22 0-36" stroke="#FDE68A" stroke-width="4" stroke-linecap="round"/>
+  <text x="300" y="365" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#F4C430">Live Culinary Stations</text>
+</svg>

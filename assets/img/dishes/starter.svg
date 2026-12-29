@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <rect width="600" height="420" fill="#1C2B22"/>
+  <circle cx="300" cy="200" r="130" fill="#273D30" stroke="#D4A017" stroke-width="2" stroke-opacity=".5"/>
+  <ellipse cx="300" cy="215" rx="95" ry="52" fill="#E8E2D5"/>
+  <rect x="235" y="185" width="32" height="32" rx="6" fill="#D97706" transform="rotate(-12 235 185)"/>
+  <rect x="285" y="175" width="34" height="34" rx="6" fill="#DC2626" transform="rotate(8 285 175)"/>
+  <rect x="335" y="190" width="30" height="30" rx="6" fill="#16A34A" transform="rotate(18 335 190)"/>
+  <circle cx="265" cy="235" r="14" fill="#15803D"/>
+  <text x="300" y="365" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#F4C430">Signature Starters</text>
+</svg>

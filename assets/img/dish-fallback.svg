@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" fill="none">
+  <rect width="400" height="280" fill="#F4F4F5"/>
+  <circle cx="200" cy="140" r="78" fill="#E4E4E7" stroke="#D97706" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="200" cy="140" r="54" fill="#18181B"/>
+  <path d="M168 152c0-17.7 14.3-29 32-29s32 11.3 32 29h-64Z" fill="#D97706"/>
+  <circle cx="200" cy="121" r="4.5" fill="#F59E0B"/>
+  <rect x="160" y="155" width="80" height="6" rx="3" fill="#F59E0B"/>
+  <text x="200" y="242" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="bold" fill="#18181B">Swadista Kitchen</text>
+</svg>

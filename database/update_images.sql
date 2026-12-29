@@ -1,0 +1,23 @@
+-- Run this in phpMyAdmin -> caterflow -> SQL tab to update all dish images
+UPDATE menu_items SET image_url = 'assets/img/dishes/starter-hero.jpg' WHERE name = 'Paneer Tikka';
+UPDATE menu_items SET image_url = 'https://images.unsplash.com/photo-1544025162-d76694265947?w=600&h=420&fit=crop&auto=format&q=85' WHERE name = 'Chicken Seekh Kebab';
+UPDATE menu_items SET image_url = 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600&h=420&fit=crop&auto=format&q=85' WHERE name = 'Dal Makhani';
+UPDATE menu_items SET image_url = 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600&h=420&fit=crop&auto=format&q=85' WHERE name = 'Paneer Butter Masala';
+UPDATE menu_items SET image_url = 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&h=420&fit=crop&auto=format&q=85' WHERE name = 'Shahi Paneer';
+UPDATE menu_items SET image_url = 'assets/img/dishes/veg-biryani.jpg' WHERE name = 'Veg Biryani';
+UPDATE menu_items SET image_url = 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&h=420&fit=crop&auto=format&q=85' WHERE name = 'Butter Chicken';
+UPDATE menu_items SET image_url = 'https://images.unsplash.com/photo-1574484284002-952d92456975?w=600&h=420&fit=crop&auto=format&q=85' WHERE name = 'Mutton Rogan Josh';
+UPDATE menu_items SET image_url = 'assets/img/dishes/biryani-hero.jpg' WHERE name = 'Chicken Biryani';
+UPDATE menu_items SET image_url = 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&h=420&fit=crop&auto=format&q=85' WHERE name = 'Ice Cream Sundae';
+UPDATE menu_items SET image_url = 'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600&h=420&fit=crop&auto=format&q=85' WHERE name = 'Fresh Lime Soda';
+UPDATE menu_items SET image_url = 'https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?w=600&h=420&fit=crop&auto=format&q=85' WHERE name = 'Live Pasta Counter';
+UPDATE menu_items SET image_url = 'https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=600&h=420&fit=crop&auto=format&q=85' WHERE name = 'Live Chaat Corner';
+UPDATE menu_items SET image_url = 'assets/img/dishes/masala-dosa.jpg' WHERE name = 'Live Dosa Station';
+UPDATE menu_items SET image_url = 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=600&h=420&fit=crop&auto=format&q=85' WHERE name = 'Veg Spring Rolls';
+UPDATE menu_items SET image_url = 'https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&h=420&fit=crop&auto=format&q=85' WHERE name = 'Hara Bhara Kebab';
+UPDATE menu_items SET image_url = 'https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600&h=420&fit=crop&auto=format&q=85' WHERE name = 'Fish Fingers';
+UPDATE menu_items SET image_url = 'assets/img/dishes/dessert-hero.jpg' WHERE name = 'Gulab Jamun';
+UPDATE menu_items SET image_url = 'assets/img/dishes/dessert-hero.jpg' WHERE name = 'Rasmalai';
+UPDATE menu_items SET image_url = 'assets/img/dishes/gajar-halwa.jpg' WHERE name = 'Gajar Halwa';
+UPDATE menu_items SET image_url = 'https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=600&h=420&fit=crop&auto=format&q=85' WHERE name = 'Masala Chai';
+UPDATE menu_items SET image_url = 'https://images.unsplash.com/photo-1536935338788-846bb9981813?w=600&h=420&fit=crop&auto=format&q=85' WHERE name = 'Signature Mocktail';

@@ -1,0 +1,73 @@
+<!DOCTYPE html> 
+<html ng-app="filterApp"> 
+<head> 
+<title>AngularJS Dynamic Filters Demo</title> 
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script> 
+<style> 
+body { 
+font-family: Arial; 
+margin: 0; 
+padding: 0; 
+background-color: #f2f2f2; 
+} 
+.container { 
+max-width: 800px; 
+margin: 0 auto; 
+padding: 20px; 
+background-color: #ffffff; 
+border-radius: 5px; 
+} 
+li { 
+margin-bottom: 10px; 
+padding: 10px; 
+background-color: #f9f9f9; 
+border-radius: 5px; 
+} 
+input[type="text"], input[type="number"] { 
+padding: 5px; 
+border: 1px solid #ccc; 
+border-radius: 3px; 
+} 
+</style> 
+</head> 
+<body ng-controller="FilterController"> 
+<div class="container">
+<h1>AngularJS Dynamic Filters Demo</h1> 
+<h2>Students List</h2> 
+<div> 
+<label for="nameFilter">Filter by Name:</label> 
+<input type="text" id="nameFilter" ng-model="filters.name"> 
+</div> 
+<br> 
+<div> 
+<label for="ageFilter">Filter by Age:</label> 
+<input type="number" id="ageFilter" ng-model="filters.age"> 
+</div> 
+<ul> 
+<li ng-repeat="student in students | filter:filters"> 
+{{ student.name }} (Age: {{ student.age }})</li> 
+</ul> 
+</div> 
+<script> 
+angular.module('filterApp', []) 
+.controller('FilterController', ['$scope', function($scope) { 
+$scope.students = [ 
+{ name: 'Aarav', age: 20 }, 
+{ name: 'Anaya', age: 22 }, 
+{ name: 'Chaitanya', age: 21 }, 
+{ name: 'Devika', age: 19 }, 
+{ name: 'Aman', age: 49 }, 
+{ name: 'Malu', age: 39 }, 
+{ name: 'Chirag', age: 25 }, 
+{ name: 'Danvith', age: 69 }, 
+{ name: 'Manav', age: 109 }, 
+{ name: 'Anu', age: 59 } 
+]; 
+$scope.filters = { 
+name: '', 
+age: '' 
+}; 
+}]); 
+</script> 
+</body> 
+</html>

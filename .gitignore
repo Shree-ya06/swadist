@@ -1,0 +1,12 @@
+# Secrets & local runtime credentials (never commit to GitHub)
+config/*_settings.json
+config/*.local.php
+.env
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
